@@ -1,3 +1,13 @@
 @addresses_from "00050000-10101D00" // US v1.3.0 (v64)
 
 // If your mod uses symbols that aren't in RedCore, you can add them here.
+
+// ItemBase
+_ZN8ItemBase12afterCollectENS_17ItemCollectStatusEi = 0x02519580;
+
+// ItemMgr
+_ZN7ItemMgr9sInstanceE = 0x101D2F80;
+_ZN7ItemMgr15spawnItemRewardERKN4sead7Vector3IfEEji = 0x0251E608;
+
+// SndAudioMgr
+_ZN11SndAudioMgr13startSystemSeEPKcN2nw3snd10OutputLineE = 0x029b54c0;
