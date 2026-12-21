@@ -3,6 +3,7 @@
 // - ...Actually use the B button
 // - Save the stored item to what it was previously if the player exits the stage via the menu
 // - Don't let mushrooms overwrite higher-tier items
+// - Save/load
 
 #include <telkin/Telkin.h>
 
